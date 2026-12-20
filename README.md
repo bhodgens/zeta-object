@@ -1092,3 +1092,4 @@ Every pull goes through the pre-commit chain (secrets scan, vet, error-pattern c
 *   **More metadata providers**: NTFS USN journal, NILFS2 - the seam probes rather than assumes.
 
 See [docs/plans/](docs/plans/) for the plan trees and [docs/gap-closure.md](docs/gap-closure.md) for development history.
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
